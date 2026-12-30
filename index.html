@@ -1,16 +1,47 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#070b11" />
-  <meta name="description" content="OpenJarvis — on-device AI assistant" />
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-  <link rel="icon" href="/favicon.ico" />
-  <title>OpenJarvis</title>
-</head>
-<body>
-  <div id="root"></div>
-  <script type="module" src="/src/main.tsx"></script>
-</body>
-</html>
+Container:
+  Kind: project
+  Create:
+    Name: index.html do Claude Flutuante
+    Doc:
+      Markdown: # index.html do Claude Flutuante
+        │ 
+        │ Apague tudo que está dentro do index.html no GitHub e cole o código abaixo.
+        │ 
+        │ ```html
+        │ <!DOCTYPE html>
+        │ <html lang="pt-BR">
+        │ <head>
+        │ <meta charset="UTF-8">
+        │ <meta name="viewport" content="width=device-width, initial-scale=1">
+        │ <title>Claude Flutuante</title>
+        │ <style>
+        │   html, body { margin:0; height:100%; background:#05060a; overflow:hidden; font-family:sans-serif; }
+        │   #palco { position:relative; height:100%; display:flex; align-items:center; justify-content:center; }
+        │   #wrap { position:relative; height:88vh; animation:flutua 4s ease-in-out infinite; }
+        │   #corpo { height:100%; display:block; mix-blend-mode:lighten; filter:drop-shadow(0 0 25px rgba(255,0,0,.35)); }
+        │   #boca { position:absolute; left:50%; top:10.5%; transform:translateX(-50%); display:flex; gap:4px; }
+        │   .brasa { width:5px; height:5px; border-radius:50%; background:#ff2a2a; box-shadow:0 0 8px #ff2a2a; opacity:0; transition:opacity .08s; }
+        │   @keyframes flutua { 0%,100% { transform:translateY(-12px); } 50% { transform:translateY(12px); } }
+        │   #aviso { position:fixed; top:10px; left:0; right:0; text-align:center; color:#ff6b6b; display:none; }
+        │   #toque { position:fixed; bottom:20px; left:0; right:0; text-align:center; color:#888; font-size:14px; }
+        │ </style>
+        │ </head>
+        │ <body>
+        │ <div id="aviso">Não achei a imagem 1000013954.png</div>
+        │ <div id="palco">
+        │   <div id="wrap">
+        │     <img id="corpo" src="1000013954.png" alt="Claude">
+        │     <div id="boca"></div>
+        │   </div>
+        │ </div>
+        │ <div id="toque">Toque na tela para ele falar</div>
+        │ <script>
+        │   const boca = document.getElementById('boca');
+        │   const brasas = [];
+        │   for (let i = 0; i < 7; i++) {
+        │     const b = document.createElement('div');
+        │     b.className = 'brasa';
+        │     boca.appendChild(b);
+        │     brasas.push(b);
+        │   }
+        │  
